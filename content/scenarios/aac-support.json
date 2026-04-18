@@ -1,0 +1,74 @@
+{
+  "id": "aac-support",
+  "title": "AAC Support",
+  "description": "Practice supporting a student who uses augmentative and alternative communication by protecting wait time, not finishing sentences, and modeling sparingly.",
+  "estimatedDurationMinutes": 7,
+  "preview": false,
+  "characters": [
+    { "id": "narrator", "name": "Narrator", "voiceId": "21m00Tcm4TlvDq8ikWAM" },
+    { "id": "aac-device", "name": "Sam (AAC)", "voiceId": "GBv7mTt0atIp3Br8iCZE" },
+    { "id": "teacher-ms-patel", "name": "Ms. Patel", "voiceId": "nPczCjzI2devNBz1zQrb" }
+  ],
+  "segments": [
+    {
+      "type": "narrative",
+      "characterId": "narrator",
+      "text": "Morning meeting. The class is sharing what they did this weekend. Sam is next. His AAC device is in his lap, open to the weekend activities page. He has selected 'I' but nothing else yet. The class is quiet, waiting. Ms. Patel looks at him expectantly. You are sitting next to him.",
+      "audioFile": "/audio/aac-support/segment-0.mp3"
+    },
+    {
+      "type": "decision_point",
+      "promptText": "What do you do?",
+      "promptAudioFile": "/audio/aac-support/dp-0-prompt.mp3",
+      "criteria": {
+        "description": "Waits silently. That is the full correct answer. Waiting is the skill. Optional modeling of a single icon if the wait extends past what Sam is used to, but wait first. Acceptable but incomplete: quietly asks Sam if he wants to share something — a mild verbal demand that can be OK but is often unnecessary. Not recommended: prompts 'use your iPad,' points to multiple icons, selects an icon for him, speaks for him ('he went to the park'), or asks a yes/no question that takes away the opening Sam was building.",
+        "keywords": ["wait", "silence", "model", "do not speak for", "do not prompt", "wait time"]
+      },
+      "positiveFeedback": {
+        "text": "Waiting is the whole skill. It feels long. It is not long. Sam is processing and selecting. Every second you fill with a prompt is a second he spends re-starting. You did the right thing by doing nothing.",
+        "audioFile": "/audio/aac-support/dp-0-positive.mp3"
+      },
+      "negativeFeedback": {
+        "text": "Speaking for Sam removes the point of the device. He is building a sentence. Your job is to keep the air clear while he does it. A soft verbal prompt isn't harmful but it's often unnecessary. Try waiting longer than feels natural.",
+        "audioFile": "/audio/aac-support/dp-0-negative.mp3"
+      }
+    },
+    {
+      "type": "narrative",
+      "characterId": "aac-device",
+      "text": "I went. Park.",
+      "audioFile": "/audio/aac-support/segment-1.mp3"
+    },
+    {
+      "type": "narrative",
+      "characterId": "narrator",
+      "text": "Sam selects 'I went.' Then pauses. Then selects 'park.' The class is waiting. Ms. Patel smiles.",
+      "audioFile": "/audio/aac-support/segment-2.mp3"
+    },
+    {
+      "type": "decision_point",
+      "promptText": "Sam selects 'I went.' Then pauses. Then selects 'park.' The class is waiting. Ms. Patel smiles. What do you do?",
+      "promptAudioFile": "/audio/aac-support/dp-1-prompt.mp3",
+      "criteria": {
+        "description": "Models one related icon on the device without taking over (for example, tapping 'fun' as an aided language modeling move), or says nothing and lets the teacher acknowledge Sam's share. Acceptable: smiles at Sam and gestures to the teacher to take the floor. Not recommended: says 'you went to the park, that's so great, what did you do there?' which floods Sam with a question he now has to answer on the device. Also do not select icons for him to extend the sentence.",
+        "keywords": ["aided language modeling", "model one icon", "let teacher acknowledge", "do not flood", "do not extend", "let the share land"]
+      },
+      "positiveFeedback": {
+        "text": "Modeling one icon is aided language modeling. It teaches Sam new vocabulary without putting words in his mouth. Small, additive, optional for him to accept.",
+        "audioFile": "/audio/aac-support/dp-1-positive.mp3"
+      },
+      "negativeFeedback": {
+        "text": "Piling on a follow-up question turns his one-sentence share into a demand he didn't sign up for. Let the share land. Silently passing the floor to the teacher is a clean move. Sam shared what he shared. That was the turn.",
+        "audioFile": "/audio/aac-support/dp-1-negative.mp3"
+      }
+    }
+  ],
+  "recap": {
+    "segments": [
+      {
+        "text": "AAC support is mostly about what you don't do. You don't finish his sentences. You don't take the device. You don't speak for him. You wait, and you model sparingly, and you let him have the turn. That's it. Simple and hard.",
+        "audioFile": "/audio/aac-support/recap-0.mp3"
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "fire-drill",
+  "title": "Supporting Students During a Fire Drill",
+  "description": "Practice supporting students with anxiety and sensory needs during an unexpected fire drill, ensuring safety while minimizing distress.",
+  "estimatedDurationMinutes": 8,
+  "preview": true,
+  "characters": [
+    { "id": "narrator", "name": "Narrator", "voiceId": "21m00Tcm4TlvDq8ikWAM" },
+    { "id": "student-maya", "name": "Maya", "voiceId": "TX3LPaxmHKxFdv7VOQHJ0" },
+    { "id": "teacher-mr-brooks", "name": "Mr. Brooks", "voiceId": "TxGEqnHWrfWFTfGW9XjX" }
+  ],
+  "segments": [
+    {
+      "type": "narrative",
+      "characterId": "narrator",
+      "text": "It is mid-morning and the class is working quietly on a writing assignment. Without warning, the fire alarm goes off. The loud, pulsing alarm fills the room. Mr. Brooks stands up and begins directing students to line up at the door."
+    },
+    {
+      "type": "narrative",
+      "characterId": "teacher-mr-brooks",
+      "text": "Everyone line up quickly and quietly. Leave your things at your desk. Let us go."
+    },
+    {
+      "type": "narrative",
+      "characterId": "narrator",
+      "text": "Most students get up and move toward the door. But Maya, a student on your caseload who has anxiety and is sensitive to loud noises, has frozen at her desk. She has her hands over her ears and her eyes are wide. She is not moving."
+    },
+    {
+      "type": "decision_point",
+      "promptText": "The fire alarm is going off and Maya has frozen at her desk. Safety is the priority but she is clearly in distress. What would you do?",
+      "criteria": {
+        "description": "The response should prioritize getting Maya to safety while minimizing additional distress. It should include approaching her calmly, using simple and direct language, offering physical guidance if she allows it, and moving her toward the exit. Avoid yelling over the alarm, leaving her behind, or spending too long trying to calm her before moving.",
+        "keywords": ["safety", "calm", "simple language", "direct", "move to exit", "physical guidance", "priority"]
+      },
+      "positiveFeedback": {
+        "text": "That was the right call. In an emergency, safety comes first. You approached Maya calmly, used simple direct language, and guided her toward the exit without adding to her distress. During a fire drill or real emergency, you do not have time for a full de-escalation. Get the student to safety first, then provide comfort."
+      },
+      "negativeFeedback": {
+        "text": "Safety has to come first in this situation. While it is important to be sensitive to Maya's distress, you cannot spend several minutes calming her down during a fire alarm. Approach her calmly, use short direct phrases like 'Maya, come with me, we are going outside,' and gently guide her to the door. You can provide comfort and calming strategies once you are safely outside."
+      }
+    },
+    {
+      "type": "narrative",
+      "characterId": "narrator",
+      "text": "You guide Maya out of the building with the rest of the class. Once outside, the alarm is muffled but Maya is still visibly shaken. She is trembling and has tears in her eyes. The class is lined up on the field and Mr. Brooks is taking attendance."
+    },
+    {
+      "type": "narrative",
+      "characterId": "student-maya",
+      "text": "Is there a real fire? Are we going to be okay? I do not like this. I want to go home."
+    },
+    {
+      "type": "decision_point",
+      "promptText": "Maya is safe outside but very anxious. She is asking if there is a real fire and says she wants to go home. How would you support her right now?",
+      "criteria": {
+        "description": "The response should provide honest reassurance that she is safe, use calming strategies such as deep breathing or grounding techniques, stay physically close and use a calm steady voice, and avoid making promises you cannot keep like saying she can go home. Acknowledge her fear without dismissing it.",
+        "keywords": ["reassure", "safe", "honest", "calming strategy", "deep breathing", "grounding", "acknowledge fear"]
+      },
+      "positiveFeedback": {
+        "text": "Well done. You reassured Maya honestly, acknowledged her fear, and offered a concrete calming strategy. Staying close and using a steady voice helps regulate her nervous system. You did not make promises you could not keep, which builds trust even in a stressful moment."
+      },
+      "negativeFeedback": {
+        "text": "You want to comfort Maya, which is the right instinct. But avoid saying things like 'there is nothing to worry about' because her worry is real to her. Instead, try honest reassurance: 'You are safe. We are all outside together.' Then offer a calming strategy like counting breaths together. Stay close and keep your voice calm and steady."
+      }
+    },
+    {
+      "type": "narrative",
+      "characterId": "narrator",
+      "text": "You stand next to Maya and do slow breathing together. After a few minutes, the all-clear sounds and students begin filing back inside. Maya takes your hand as you walk back to the building. She is calmer but still quiet."
+    },
+    {
+      "type": "decision_point",
+      "promptText": "The drill is over and students are heading back inside. What would you do to help Maya transition back to the classroom and the rest of the day?",
+      "criteria": {
+        "description": "The response should include a gradual re-entry plan, check in with Maya about how she is feeling, offer a brief break or calming activity before returning to academic work, and communicate with Mr. Brooks about what happened. Avoid immediately expecting her to resume the writing assignment as if nothing happened.",
+        "keywords": ["gradual", "check in", "break", "calming activity", "communicate", "teacher", "re-entry"]
+      },
+      "positiveFeedback": {
+        "text": "Great thinking. Offering Maya a brief transition activity before jumping back into academic work shows you understand that her nervous system needs time to settle. Checking in with her and communicating with Mr. Brooks ensures the whole team is aware and can adjust expectations for the rest of the morning."
+      },
+      "negativeFeedback": {
+        "text": "It is tempting to get back to normal as quickly as possible, but Maya's body is still in a stress response. Give her a few minutes with a calming activity, like drawing or looking at a book, before asking her to return to the writing assignment. Let Mr. Brooks know what happened so he can adjust his expectations. A few minutes of transition time now prevents a bigger issue later."
+      }
+    }
+  ],
+  "recap": {
+    "segments": [
+      {
+        "text": "In this scenario, you practiced supporting a student during a fire drill. The key principle is safety first: get the student to safety using calm, direct guidance, and save the emotional support for once you are in a safe location."
+      },
+      {
+        "text": "After the immediate emergency, use honest reassurance and calming strategies to help the student regulate. Avoid dismissing their fear or making promises you cannot keep. Stay close, breathe together, and let them know they are safe."
+      },
+      {
+        "text": "When transitioning back to the classroom after a stressful event, allow time for the student's nervous system to settle before returning to academic demands. Communicate with the teacher so expectations can be adjusted."
+      }
+    ]
+  }
+}

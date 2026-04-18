@@ -1,0 +1,74 @@
+{
+  "id": "transition-refusal",
+  "title": "Transition Refusal",
+  "description": "Practice supporting a transition from a preferred activity to a non-preferred one without entering a power struggle, using choice, first-then language, and warm boundary-holding.",
+  "estimatedDurationMinutes": 8,
+  "preview": false,
+  "characters": [
+    { "id": "narrator", "name": "Narrator", "voiceId": "21m00Tcm4TlvDq8ikWAM" },
+    { "id": "student-dev", "name": "Dev", "voiceId": "g5CIjZEefAph4nQFvHAz" },
+    { "id": "teacher-ms-reyes", "name": "Ms. Reyes", "voiceId": "Xb7hH8MSUJpSbSDYk0k2" }
+  ],
+  "segments": [
+    {
+      "type": "narrative",
+      "characterId": "narrator",
+      "text": "It's 10:15. Dev has been on the iPad math game for twenty minutes. Reading group starts in two minutes. The visual schedule on the wall shows iPad, then reading group. Dev is still engaged with the iPad. You walk over.",
+      "audioFile": "/audio/transition-refusal/segment-0.mp3"
+    },
+    {
+      "type": "decision_point",
+      "promptText": "How do you open the transition?",
+      "promptAudioFile": "/audio/transition-refusal/dp-0-prompt.mp3",
+      "criteria": {
+        "description": "Gives a warning ('two more minutes on the iPad, then reading group'), references the visual schedule, offers a choice within the transition ('do you want to bring your water to reading group or leave it here'), or uses first-then language. Acceptable but incomplete: says 'time to go to reading group' without a warning or choice. Not recommended: takes the iPad away without warning, raises voice, or says 'you have to come now.'",
+        "keywords": ["warning", "visual schedule", "choice", "first-then", "two minutes"]
+      },
+      "positiveFeedback": {
+        "text": "Good. A warning plus a choice gives Dev time to shift and a small sense of control. That's the whole game for transitions like this.",
+        "audioFile": "/audio/transition-refusal/dp-0-positive.mp3"
+      },
+      "negativeFeedback": {
+        "text": "That's not wrong, but notice what you didn't give him: a warning, or any choice inside the transition. Both of those would have been cheap and probably effective. Taking the iPad without warning is almost guaranteed to escalate. Dev doesn't need the iPad, he needs the sense that he gets to finish what he started and gets a say in what happens next.",
+        "audioFile": "/audio/transition-refusal/dp-0-negative.mp3"
+      }
+    },
+    {
+      "type": "narrative",
+      "characterId": "student-dev",
+      "text": "No, not yet.",
+      "audioFile": "/audio/transition-refusal/segment-1.mp3"
+    },
+    {
+      "type": "narrative",
+      "characterId": "narrator",
+      "text": "Dev says 'no, not yet.' He's still playing. Two minutes are up.",
+      "audioFile": "/audio/transition-refusal/segment-2.mp3"
+    },
+    {
+      "type": "decision_point",
+      "promptText": "Dev says 'no, not yet.' He's still playing. Two minutes are up. What do you do?",
+      "promptAudioFile": "/audio/transition-refusal/dp-1-prompt.mp3",
+      "criteria": {
+        "description": "Acknowledges the feeling, holds the boundary warmly, offers a choice about how to transition (not whether to transition), uses first-then, or references the visual schedule calmly. Acceptable: gets the teacher's attention while staying near Dev. Not recommended: negotiates more time without a clear end, lectures about the rules, or removes the iPad physically.",
+        "keywords": ["acknowledge", "boundary", "choice", "first-then", "visual schedule", "warm"]
+      },
+      "positiveFeedback": {
+        "text": "That's the move. You acknowledged what he's feeling, you kept the boundary, and you gave him a choice about how to get there. The schedule stays. His agency stays. Both matter.",
+        "audioFile": "/audio/transition-refusal/dp-1-positive.mp3"
+      },
+      "negativeFeedback": {
+        "text": "Adding more minutes with no clear end teaches Dev that 'no' extends the preferred activity. You can hold the line and still be warm. Getting the teacher is fine, but make sure you stay close to Dev while you do, so the handoff feels calm, not like you're reporting him.",
+        "audioFile": "/audio/transition-refusal/dp-1-negative.mp3"
+      }
+    }
+  ],
+  "recap": {
+    "segments": [
+      {
+        "text": "Transitions are where a lot of refusals live. You kept the schedule, you kept the boundary, and you kept Dev's sense of agency. That's the pattern. Warn, offer a small choice inside the transition, hold the line warmly.",
+        "audioFile": "/audio/transition-refusal/recap-0.mp3"
+      }
+    ]
+  }
+}

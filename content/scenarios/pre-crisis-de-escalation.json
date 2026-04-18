@@ -1,0 +1,68 @@
+{
+  "id": "pre-crisis-de-escalation",
+  "title": "Pre-Crisis De-Escalation",
+  "description": "Practice recognizing early signs a student is heading toward crisis and responding with reduced demands, quiet presence, and strategic use of space.",
+  "estimatedDurationMinutes": 8,
+  "preview": false,
+  "characters": [
+    { "id": "narrator", "name": "Narrator", "voiceId": "21m00Tcm4TlvDq8ikWAM" },
+    { "id": "student-amara", "name": "Amara", "voiceId": "jsCqWAovK2LkecY7zXl4" },
+    { "id": "teacher-mr-chen", "name": "Mr. Chen", "voiceId": "onwK4e9ZLuTAKqWW03F9" }
+  ],
+  "segments": [
+    {
+      "type": "narrative",
+      "characterId": "narrator",
+      "text": "Amara just came in from recess. Something happened with a peer but she hasn't said what. Her hood is up, her head is down, and her backpack is still on her lap. The class is moving to independent work in about a minute. You are standing near her desk.",
+      "audioFile": "/audio/pre-crisis-de-escalation/segment-0.mp3"
+    },
+    {
+      "type": "decision_point",
+      "promptText": "What do you do first?",
+      "promptAudioFile": "/audio/pre-crisis-de-escalation/dp-0-prompt.mp3",
+      "criteria": {
+        "description": "Quiet presence near her without demand, a brief check-in that does not require her to speak ('I'm here if you need anything'), offering a sensory option (quiet corner, headphones, water), or leaving a visual choice card on the desk. Acceptable but incomplete: asks 'are you okay?' — a reflex that often fails with a student already shutting down. Not recommended: asks her to explain what happened, asks her to put her hood down, tells her the class is starting, or touches her without warning.",
+        "keywords": ["presence", "no demand", "sensory option", "non-verbal", "choice card", "here if you need"]
+      },
+      "positiveFeedback": {
+        "text": "That's exactly right. Presence without demand. You gave her a way to accept help without having to talk. That's what pre-crisis regulation looks like.",
+        "audioFile": "/audio/pre-crisis-de-escalation/dp-0-positive.mp3"
+      },
+      "negativeFeedback": {
+        "text": "Asking 'are you okay' is almost always the first instinct, and it's almost always the wrong one for a student already shutting down. She can't answer. Offer something she can accept non-verbally instead. Adding demands right now is going to push her further into shutdown or trigger a bigger response. The goal right now is less, not more.",
+        "audioFile": "/audio/pre-crisis-de-escalation/dp-0-negative.mp3"
+      }
+    },
+    {
+      "type": "narrative",
+      "characterId": "narrator",
+      "text": "The class has started independent work. Amara hasn't moved. Her hood is still up. You notice her breathing is faster.",
+      "audioFile": "/audio/pre-crisis-de-escalation/segment-1.mp3"
+    },
+    {
+      "type": "decision_point",
+      "promptText": "The class has started independent work. Amara hasn't moved. Her hood is still up. You notice her breathing is faster. What do you do next?",
+      "promptAudioFile": "/audio/pre-crisis-de-escalation/dp-1-prompt.mp3",
+      "criteria": {
+        "description": "Offers to move with her to a quieter space using minimal words, suggests the calm corner or hallway with the teacher's permission, quietly gets the teacher's attention, or offers a preferred sensory item. Acceptable: stays in silent proximity and waits for the teacher to check in. Not recommended: tries to start the assignment with her, asks a question about the peer conflict, tells her 'you need to breathe.'",
+        "keywords": ["quieter space", "minimal words", "calm corner", "teacher", "sensory item", "silent proximity"]
+      },
+      "positiveFeedback": {
+        "text": "You moved toward the right thing: a shift in environment with minimal verbal demand. The fewer words you use right now, the better.",
+        "audioFile": "/audio/pre-crisis-de-escalation/dp-1-positive.mp3"
+      },
+      "negativeFeedback": {
+        "text": "Telling her to breathe is going to feel like another demand. The assignment is not the priority right now. Regulation is. Staying close and silent is legitimate, but if the fast breathing continues, getting the teacher in the loop is the next move. She shouldn't have to sit with this alone.",
+        "audioFile": "/audio/pre-crisis-de-escalation/dp-1-negative.mp3"
+      }
+    }
+  ],
+  "recap": {
+    "segments": [
+      {
+        "text": "You read the signs early. You reduced demands instead of adding them. You offered her a way to regulate without making her explain herself first. That's pre-crisis work. Fewer words, more space, quiet support.",
+        "audioFile": "/audio/pre-crisis-de-escalation/recap-0.mp3"
+      }
+    ]
+  }
+}

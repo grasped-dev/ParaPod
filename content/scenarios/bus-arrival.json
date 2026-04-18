@@ -1,0 +1,83 @@
+{
+  "id": "bus-arrival",
+  "title": "Greeting Students at Bus Arrival",
+  "description": "Practice greeting students at morning bus arrival, setting a positive tone for the day, and identifying students who may need extra support.",
+  "estimatedDurationMinutes": 7,
+  "preview": true,
+  "characters": [
+    { "id": "narrator", "name": "Narrator", "voiceId": "21m00Tcm4TlvDq8ikWAM" },
+    { "id": "student-noah", "name": "Noah", "voiceId": "g5CIjZEefAph4nQFvHAz" },
+    { "id": "teacher-ms-grant", "name": "Ms. Grant", "voiceId": "XB0fDUnXU5powFXDhCwa" }
+  ],
+  "segments": [
+    {
+      "type": "narrative",
+      "characterId": "narrator",
+      "text": "It is 7:45 in the morning and buses are pulling up to the school. You are stationed at the front entrance to greet students as they arrive. Your role is to welcome students, help them get to their classrooms, and watch for anyone who might be having a rough start to the day."
+    },
+    {
+      "type": "narrative",
+      "characterId": "narrator",
+      "text": "Most students file past with waves and good mornings. Then you notice Noah, a second-grader on your caseload, stepping off the bus. He is walking slowly with his head down, dragging his backpack on the ground. He does not make eye contact with anyone."
+    },
+    {
+      "type": "decision_point",
+      "promptText": "Noah is arriving at school and seems to be having a difficult morning. How would you greet him and assess what he might need?",
+      "criteria": {
+        "description": "The response should include a warm but low-pressure greeting, a brief check-in that gives Noah space to share or not, and an observation of his body language and mood without making assumptions. Avoid interrogating him, ignoring the signs, or immediately escalating to the teacher.",
+        "keywords": ["warm greeting", "low-pressure", "check-in", "body language", "space", "observe"]
+      },
+      "positiveFeedback": {
+        "text": "Nice approach. A warm, low-pressure greeting gives Noah the message that you notice him and care, without putting him on the spot. Observing his body language and offering a simple check-in lets him share if he is ready. Sometimes just knowing a trusted adult noticed is enough to shift a student's morning."
+      },
+      "negativeFeedback": {
+        "text": "Your instinct to check in is right, but try to keep it lighter. A student who is already having a hard morning may shut down if they feel interrogated. Try a simple 'good morning, Noah' with a smile, and then a low-key observation like 'looks like it might be a tough morning. I am here if you need anything.' Give him the choice to engage or not."
+      }
+    },
+    {
+      "type": "narrative",
+      "characterId": "student-noah",
+      "text": "I do not want to go to class. My mom and dad were fighting this morning and I could not sleep.",
+      "audioFile": null
+    },
+    {
+      "type": "narrative",
+      "characterId": "narrator",
+      "text": "Noah has shared something personal and is clearly upset. Other students are still arriving and you need to stay at your post, but Noah needs support right now."
+    },
+    {
+      "type": "decision_point",
+      "promptText": "Noah has told you about a difficult situation at home. You need to support him while staying at your bus duty post. What would you do?",
+      "criteria": {
+        "description": "The response should validate Noah's feelings briefly, ensure he gets to a safe and supportive adult such as the school counselor or his teacher, communicate the situation to the appropriate staff member, and maintain your bus duty responsibilities. Avoid dismissing what he shared, making promises you cannot keep, or leaving your post unattended.",
+        "keywords": ["validate", "safe adult", "counselor", "communicate", "bus duty", "brief"]
+      },
+      "positiveFeedback": {
+        "text": "That was well handled. You validated Noah's feelings quickly, connected him with a safe adult, and communicated the situation to the right person without abandoning your bus duty responsibilities. Knowing when and how to hand off to another staff member is a critical skill, especially during busy arrival times."
+      },
+      "negativeFeedback": {
+        "text": "You want to help Noah, and that is important. But you also need to stay at your post during bus arrival for safety reasons. Try to validate his feelings briefly, like 'I am sorry you had a rough night. That sounds hard.' Then connect him with another trusted adult, like the counselor or Ms. Grant, who can give him the time and attention he needs right now."
+      }
+    },
+    {
+      "type": "narrative",
+      "characterId": "teacher-ms-grant",
+      "text": "Thanks for letting me know. I will make sure the counselor checks in with him this morning. You did the right thing."
+    },
+    {
+      "type": "narrative",
+      "characterId": "narrator",
+      "text": "Noah walks to his classroom with Ms. Grant. He looks a little lighter. You continue greeting the remaining students, knowing that your quick check-in and handoff made a real difference in Noah's morning."
+    }
+  ],
+  "recap": {
+    "segments": [
+      {
+        "text": "In this scenario, you practiced greeting students at bus arrival and identifying a student who needed extra support. Morning arrival is a key moment to set the tone for a student's day. A warm, observant greeting can catch problems early."
+      },
+      {
+        "text": "When a student shares something personal or concerning, validate their feelings briefly and connect them with the right support person. You do not need to solve the problem yourself. Knowing when to hand off is just as important as knowing when to step in."
+      }
+    ]
+  }
+}

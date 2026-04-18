@@ -1,0 +1,67 @@
+{
+  "id": "behavior-plan-implementation",
+  "title": "Behavior Plan Implementation",
+  "description": "Practice implementing a written behavior intervention plan consistently and warmly, prompting the replacement behavior and running the plan as the team built it.",
+  "estimatedDurationMinutes": 8,
+  "preview": false,
+  "characters": [
+    { "id": "narrator", "name": "Narrator", "voiceId": "21m00Tcm4TlvDq8ikWAM" },
+    { "id": "student-jordan", "name": "Jordan", "voiceId": "TX3LPaxmHKxFdv7VOQHJ" }
+  ],
+  "segments": [
+    {
+      "type": "narrative",
+      "characterId": "narrator",
+      "text": "Jordan just sat down to a writing assignment. He picks up the pencil, puts it down, and says 'I'm not doing this.' This is the antecedent pattern the BIP names. You have the BIP card in your pocket. The replacement behavior being taught is requesting a break with the break card.",
+      "audioFile": "/audio/behavior-plan-implementation/segment-0.mp3"
+    },
+    {
+      "type": "decision_point",
+      "promptText": "What's your first move?",
+      "promptAudioFile": "/audio/behavior-plan-implementation/dp-0-prompt.mp3",
+      "criteria": {
+        "description": "Prompts the replacement behavior by gesturing to the break card, says something like 'Jordan, if you need a break you can show me the card,' offers the choice written in the BIP, or uses the specific language the team has agreed on. Acceptable but incomplete: offers a break without referencing the card or the BIP language. Not recommended: tries to convince Jordan to start, moralizes ('this is what we're doing right now'), ignores the protest, or changes the assignment without authorization.",
+        "keywords": ["break card", "replacement behavior", "BIP", "prompt", "team language", "card"]
+      },
+      "positiveFeedback": {
+        "text": "That's the BIP in action. You prompted the replacement behavior, you used the team's language, and you made the break card the path of least resistance. That's exactly what the plan asked for.",
+        "audioFile": "/audio/behavior-plan-implementation/dp-0-positive.mp3"
+      },
+      "negativeFeedback": {
+        "text": "The break itself is fine. The part you skipped was teaching the replacement behavior. The whole point of the card is that Jordan learns to use it. Prompt the card every time, even when you feel like you shouldn't need to. Moralizing or convincing is not in the plan. The plan is a contract the team built. Your job is to run it consistently.",
+        "audioFile": "/audio/behavior-plan-implementation/dp-0-negative.mp3"
+      }
+    },
+    {
+      "type": "narrative",
+      "characterId": "narrator",
+      "text": "Jordan takes a break. Three minutes later, he's back at the desk, staring at the paper.",
+      "audioFile": "/audio/behavior-plan-implementation/segment-1.mp3"
+    },
+    {
+      "type": "decision_point",
+      "promptText": "Jordan takes a break. Three minutes later, he's back at the desk, staring at the paper. What do you do now?",
+      "promptAudioFile": "/audio/behavior-plan-implementation/dp-1-prompt.mp3",
+      "criteria": {
+        "description": "Offers a first-then statement (first one sentence, then another break), uses partial participation if the BIP allows it, sits with him without doing the work for him, or prompts with a minimal starting point. Acceptable: asks him what part he wants to start with. Not recommended: writes the first sentence for him, withdraws the break card as a consequence, or says 'you already had a break.'",
+        "keywords": ["first-then", "partial participation", "minimal demand", "sit with", "starting point", "break card stays"]
+      },
+      "positiveFeedback": {
+        "text": "Good. Small demand, small success, pathway back to another break. That rhythm is what the BIP is building. The relationship stays intact and the skill accumulates.",
+        "audioFile": "/audio/behavior-plan-implementation/dp-1-positive.mp3"
+      },
+      "negativeFeedback": {
+        "text": "Taking the break card as a consequence breaks the contract. The card is how he asks for what he needs. You can't take that away without unmaking the plan. Giving choice is fine, but be ready for him to cycle back to protest, and be ready to prompt the card again. Stick to the plan.",
+        "audioFile": "/audio/behavior-plan-implementation/dp-1-negative.mp3"
+      }
+    }
+  ],
+  "recap": {
+    "segments": [
+      {
+        "text": "Behavior plans are contracts the team builds together. Your job is to run the plan consistently, warmly, and without making it personal. That's the work. Run the plan. Keep the relationship.",
+        "audioFile": "/audio/behavior-plan-implementation/recap-0.mp3"
+      }
+    ]
+  }
+}

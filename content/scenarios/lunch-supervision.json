@@ -1,0 +1,86 @@
+{
+  "id": "lunch-supervision",
+  "title": "Managing Lunchroom Behavior",
+  "description": "Practice supporting students with behavioral needs during the unstructured and often overwhelming lunchroom environment.",
+  "estimatedDurationMinutes": 9,
+  "preview": true,
+  "characters": [
+    { "id": "narrator", "name": "Narrator", "voiceId": "21m00Tcm4TlvDq8ikWAM" },
+    { "id": "student-diego", "name": "Diego", "voiceId": "jBpfuIE2acCO8z3wKNLl" },
+    { "id": "student-keisha", "name": "Keisha", "voiceId": "jsCqWAovK2LkecY7zXl4" }
+  ],
+  "segments": [
+    {
+      "type": "narrative",
+      "characterId": "narrator",
+      "text": "It is lunchtime and the cafeteria is loud and crowded. You are assigned to support two students on your caseload, Diego and Keisha, who both have behavior intervention plans. Diego tends to get overstimulated in noisy environments and Keisha sometimes has difficulty with personal space boundaries."
+    },
+    {
+      "type": "narrative",
+      "characterId": "narrator",
+      "text": "You see Diego sitting at the end of a long table, covering his ears and not eating. A few seats away, Keisha is leaning into the space of the student next to her, reaching across to grab food from another student's tray."
+    },
+    {
+      "type": "decision_point",
+      "promptText": "You need to support both Diego and Keisha, but they have different needs right now. What would you do first and why?",
+      "criteria": {
+        "description": "The response should demonstrate prioritization based on immediate need and safety, address the student whose behavior could escalate into a conflict first while keeping the other student in view, and explain the reasoning. Avoid ignoring either student or trying to address both at the exact same time with a single intervention.",
+        "keywords": ["prioritize", "safety", "escalation", "reasoning", "both students", "immediate need"]
+      },
+      "positiveFeedback": {
+        "text": "Good prioritization. You identified which situation had the higher risk of escalation and addressed it first while keeping the other student in your awareness. In a busy environment like the cafeteria, you often cannot address everything at once. Thinking about safety and escalation risk helps you make smart decisions quickly."
+      },
+      "negativeFeedback": {
+        "text": "Both students need support, but trying to handle both at the exact same moment can mean neither gets effective help. Think about which situation is more likely to escalate into a conflict or safety issue in the next few seconds. Address that one first with a quick intervention, then move to the other student. Explain your reasoning so you are practicing intentional decision-making."
+      }
+    },
+    {
+      "type": "narrative",
+      "characterId": "student-keisha",
+      "text": "I just wanted to see what she had! I was not going to take it!"
+    },
+    {
+      "type": "narrative",
+      "characterId": "narrator",
+      "text": "You have redirected Keisha about personal space. She is sitting back in her own area but looks annoyed. Now you turn your attention to Diego, who still has his ears covered and has not touched his lunch."
+    },
+    {
+      "type": "decision_point",
+      "promptText": "Diego is overwhelmed by the noise in the cafeteria and is not eating. How would you support him?",
+      "criteria": {
+        "description": "The response should offer Diego a sensory support such as noise-reducing headphones or a quieter eating location, check in with him using simple language, and respect his need for reduced stimulation. Avoid forcing him to eat, drawing attention to him, or removing him from the cafeteria without offering a choice.",
+        "keywords": ["sensory support", "headphones", "quiet", "choice", "simple language", "check in"]
+      },
+      "positiveFeedback": {
+        "text": "Well done. You offered Diego a sensory support and a choice about his environment without drawing attention to him. Checking in with simple language respects that he may not be able to process complex questions when he is overwhelmed. Giving him options helps him feel in control of a situation that feels out of control."
+      },
+      "negativeFeedback": {
+        "text": "You are right to check on Diego, but keep your approach low-key. In a noisy environment, a student who is already overwhelmed needs less input, not more. Try offering one or two simple choices: headphones or a quieter spot. Use short sentences and a calm voice. Avoid asking open-ended questions when he is in sensory overload."
+      }
+    },
+    {
+      "type": "narrative",
+      "characterId": "student-diego",
+      "text": "Can I go to the quiet table? It is too loud here.",
+      "audioFile": null
+    },
+    {
+      "type": "narrative",
+      "characterId": "narrator",
+      "text": "You walk Diego to the quiet table near the window. He puts on his headphones, takes a few bites of his sandwich, and visibly relaxes. You position yourself where you can see both Diego and Keisha for the rest of lunch."
+    }
+  ],
+  "recap": {
+    "segments": [
+      {
+        "text": "In this scenario, you practiced managing lunchroom behavior for two students with different needs. The key skill is prioritization: assess which situation has the highest risk of escalation and address it first while keeping the other student in your awareness."
+      },
+      {
+        "text": "The cafeteria is one of the most challenging environments for students with sensory or behavioral needs. Having a plan for sensory supports like headphones or a quiet eating area, and knowing each student's triggers, helps you respond quickly and effectively."
+      },
+      {
+        "text": "When supporting multiple students, you cannot do everything at once. Make intentional decisions about where to focus your attention, communicate briefly with each student, and position yourself where you can monitor the whole situation."
+      }
+    ]
+  }
+}

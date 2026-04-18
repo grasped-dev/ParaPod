@@ -1,0 +1,70 @@
+{
+  "id": "sensory-overload",
+  "title": "Sensory Overload in a Classroom",
+  "description": "Practice recognizing early signs of sensory overload and choosing a response that supports the student without escalating the situation or isolating them.",
+  "estimatedDurationMinutes": 10,
+  "preview": true,
+  "characters": [
+    { "id": "narrator", "name": "Narrator", "voiceId": "21m00Tcm4TlvDq8ikWAM" },
+    { "id": "student-marcus", "name": "Marcus", "voiceId": "jBpfuIE2acCO8z3wKNLl" },
+    { "id": "teacher-ms-allen", "name": "Ms. Allen", "voiceId": "XrExE9yKIg1WjnnlVkGX" }
+  ],
+  "segments": [
+    {
+      "type": "narrative",
+      "characterId": "narrator",
+      "text": "It's mid-morning. Marcus has been working on a math worksheet for about eight minutes. You notice his pencil is tapping faster. He's covering one ear with his hand."
+    },
+    {
+      "type": "decision_point",
+      "promptText": "What do you do first?",
+      "criteria": {
+        "description": "The response should describe offering a break, moving closer without crowding, offering noise-canceling headphones, asking Marcus what he needs, or narrating calmly to reduce the overload. Any of these paths are good. Asking the teacher what to do is acceptable but incomplete since the para could also act directly. Telling Marcus to keep working, raising voice, physically moving him without warning, or ignoring the signs is not recommended.",
+        "keywords": ["break", "headphones", "choice", "calm", "close", "ask", "needs", "quiet"]
+      },
+      "positiveFeedback": {
+        "text": "Good move. You read the signs early and gave Marcus a choice. Early and low-word is the pattern."
+      },
+      "negativeFeedback": {
+        "text": "Think about what Marcus is showing you right now. The signs are already there. Pushing through the worksheet will almost always escalate this. Try again and lead with a choice for him."
+      }
+    },
+    {
+      "type": "narrative",
+      "characterId": "narrator",
+      "text": "Marcus nods and puts on the headphones. A minute later he pushes them off. His distress is escalating. You hear a low whine."
+    },
+    {
+      "type": "decision_point",
+      "promptText": "What do you try next?",
+      "criteria": {
+        "description": "The response should describe offering to move to the calm corner together, narrating what is happening in short phrases, keeping language minimal, or giving Marcus a choice about how to move. Getting the teacher's attention while staying next to Marcus is acceptable. Physical guidance without warning, continuing the worksheet, walking away, or piling on verbal instructions is not recommended.",
+        "keywords": ["calm corner", "move together", "short phrases", "minimal", "choice", "stay close"]
+      },
+      "positiveFeedback": {
+        "text": "That's it. Short phrases, clear choice, shared movement. You kept his agency intact while moving him to a less overwhelming space."
+      },
+      "negativeFeedback": {
+        "text": "Think about what's happening for Marcus sensorily. More words and more instructions add to the overload. Try a shorter phrase and a concrete choice."
+      }
+    },
+    {
+      "type": "narrative",
+      "characterId": "narrator",
+      "text": "You stayed close. You gave him choices. You narrated what was happening without overwhelming him with words. That's the pattern here: early, low-word, choice-offering presence."
+    }
+  ],
+  "recap": {
+    "segments": [
+      {
+        "text": "In this scenario, you practiced recognizing early signs of sensory overload and responding before the situation escalated. The key pattern is early, low-word, choice-offering presence."
+      },
+      {
+        "text": "When a first intervention does not hold, keep your language minimal and offer shared movement to a calmer space. More words add to the overload. Short phrases and concrete choices preserve the student's agency."
+      },
+      {
+        "text": "Remember: the reusable structure is early signs, first intervention, escalation, second intervention, debrief. You can apply this pattern to any student showing signs of sensory distress."
+      }
+    ]
+  }
+}
